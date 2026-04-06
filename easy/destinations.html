@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Destinations | EBONG-BAO Travels</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">EBONG-BAO Travels</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="#packages">Tour Packages</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#student">Student Deals</a></li>
+        <li><a href="#visa">Visa & Travel Assistance</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <section class="hero hero-small">
+      <div class="hero-content">
+        <h1>Top Destinations</h1>
+        <p>Discover our most popular travel destinations and find your perfect trip!</p>
+      </div>
+      <div class="hero-img hero-img-destination"></div>
+    </section>
+  </header>
+  
+  <main>
+    <!-- Filters Section -->
+    <section class="filters-section">
+      <h2>Filter by Experience</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="budget">Budget Travel</button>
+        <button class="filter-btn" data-filter="luxury">Luxury</button>
+        <button class="filter-btn" data-filter="student">Student-Friendly</button>
+        <button class="filter-btn" data-filter="adventure">Adventure</button>
+      </div>
+    </section>
+
+    <!-- Destinations Gallery -->
+    <section class="destinations-gallery">
+      <div class="destination-card" data-type="budget,student,adventure">
+        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&w=400&q=80" alt="Bali">
+        <div class="destination-info">
+          <h3>Bali, Indonesia</h3>
+          <p>Escape to tropical paradise! Perfect for surfers, yoga lovers, and budget travelers.</p>
+          <ul>
+            <li>Budget: $$</li>
+            <li>Experience: Adventure, Student-Friendly</li>
+            <li>Best Time: April - October</li>
+          </ul>
+          <button class="book-btn">Book Now</button>
+        </div>
+      </div>
+      <div class="destination-card" data-type="luxury,adventure">
+        <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&w=400&q=80" alt="Dubai">
+        <div class="destination-info">
+          <h3>Dubai, UAE</h3>
+          <p>Luxury shopping, iconic architecture, desert adventures and world-class hotels.</p>
+          <ul>
+            <li>Budget: $$$</li>
+            <li>Experience: Luxury, Adventure</li>
+            <li>Best Time: November - March</li>
+          </ul>
+          <button class="book-btn">Book Now</button>
+        </div>
+      </div>
+      <div class="destination-card" data-type="student,budget">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&w=400&q=80" alt="New York">
+        <div class="destination-info">
+          <h3>New York, USA</h3>
+          <p>Explore the bustling city life, iconic sights, and vibrant student culture.</p>
+          <ul>
+            <li>Budget: $$</li>
+            <li>Experience: Student-Friendly, Budget</li>
+            <li>Best Time: April - June, September - November</li>
+          </ul>
+          <button class="book-btn">Book Now</button>
+        </div>
+      </div>
+      <div class="destination-card" data-type="luxury,adventure">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&w=400&q=80" alt="Paris">
+        <div class="destination-info">
+          <h3>Paris, France</h3>
+          <p>Romantic getaways, world-class cuisine, art, and luxury shopping.</p>
+          <ul>
+            <li>Budget: $$$</li>
+            <li>Experience: Luxury, Adventure</li>
+            <li>Best Time: April - June, September - October</li>
+          </ul>
+          <button class="book-btn">Book Now</button>
+        </div>
+      </div>
+      <div class="destination-card" data-type="adventure,budget">
+        <img src="https://images.unsplash.com/photo-1433878455169-4698b20b6be9?auto=format&w=400&q=80" alt="Cape Town">
+        <div class="destination-info">
+          <h3>Cape Town, South Africa</h3>
+          <p>Adventure lovers' dream: mountains, beaches, and wildlife experiences.</p>
+          <ul>
+            <li>Budget: $$</li>
+            <li>Experience: Adventure, Budget</li>
+            <li>Best Time: November - February</li>
+          </ul>
+          <button class="book-btn">Book Now</button>
+        </div>
+      </div>
+      <div class="destination-card" data-type="student,budget">
+        <img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&w=400&q=80" alt="Bangkok">
+        <div class="destination-info">
+          <h3>Bangkok, Thailand</h3>
+          <p>Street food, vibrant culture, and affordable city life for students & backpackers.</p>
+          <ul>
+            <li>Budget: $</li>
+            <li>Experience: Student-Friendly, Budget</li>
+            <li>Best Time: November - February</li>
+          </ul>
+          <button class="book-btn">Book Now</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 EBONG-BAO Travels. All rights reserved.</p>
+    <div class="social-icons">
+      <a href="#" aria-label="Facebook"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg" alt="Facebook" /></a>
+      <a href="#" aria-label="Instagram"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram" /></a>
+      <a href="#" aria-label="Twitter"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/twitter.svg" alt="Twitter" /></a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
